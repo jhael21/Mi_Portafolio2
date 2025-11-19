@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Estudiantil</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="img/perfil.jpg" alt="Foto de perfil" class="profile-pic">
+            <h1>Juan Pérez</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#fisica">Física</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="sobre-mi" class="section">
+        <h2>Sobre mí</h2>
+        <p>Soy estudiante apasionado por la ciencia y la tecnología. Me encanta aprender sobre física y aplicar mis conocimientos en proyectos prácticos.</p>
+        <h3>Habilidades:</h3>
+        <ul class="skills">
+            <li>Resolución de problemas</li>
+            <li>HTML y CSS</li>
+            <li>JavaScript básico</li>
+            <li>Trabajo en equipo</li>
+        </ul>
+    </section>
+
+    <section id="fisica" class="section">
+        <h2>Proyectos de Física</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <img src="img/proyecto1.jpg" alt="Proyecto 1">
+                <h3>Ley de Newton</h3>
+                <p>Simulación interactiva sobre las leyes del movimiento.</p>
+                <a href="#" class="btn">Ver proyecto</a>
+            </div>
+            <div class="project-card">
+                <img src="img/proyecto2.jpg" alt="Proyecto 2">
+                <h3>Óptica</h3>
+                <p>Experimento virtual sobre reflexión y refracción de la luz.</p>
+                <a href="#" class="btn">Ver proyecto</a>
+            </div>
+            <div class="project-card">
+                <img src="img/proyecto3.jpg" alt="Proyecto 3">
+                <h3>Electricidad</h3>
+                <p>Modelo básico de circuito eléctrico con explicación.</p>
+                <a href="#" class="btn">Ver proyecto</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section">
+        <h2>Contacto</h2>
+        <form id="contact-form">
+            <input type="text" id="nombre" placeholder="Nombre" required>
+            <input type="email" id="correo" placeholder="Correo electrónico" required>
+            <textarea id="mensaje" placeholder="Mensaje" required></textarea>
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#"><img src="img/facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="img/linkedin.png" alt="LinkedIn"></a>
+            <a href="#"><img src="img/github.png" alt="GitHub"></a>
+        </div>
+        <p>&copy; 2025 Juan Pérez. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
